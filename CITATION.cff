@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use this code, please cite the paper."
-title: "The Shortcut Index: Screening Phishing Corpora for Shortcut Contamination"
+title: "Measuring Shortcut Contamination in Phishing Corpora: The Shortcut Index"
 license: MIT
 repository-code: "https://github.com/siam1234-Brand/Measuring-Shortcut-Contamination-in-Phishing-Corpora-The-Shortcut-Index"
 authors:
@@ -15,7 +15,7 @@ authors:
     affiliation: "American International University-Bangladesh (AIUB)"
 preferred-citation:
   type: conference-paper
-  title: "The Shortcut Index: Screening Phishing Corpora for Shortcut Contamination"
+  title: "Measuring Shortcut Contamination in Phishing Corpora: The Shortcut Index"
   authors:
     - given-names: "Md. Mahabubur Rahaman"
       family-names: "Siam"

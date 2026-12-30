@@ -1,9 +1,17 @@
-# The Shortcut Index: Screening Phishing Corpora for Shortcut Contamination
+<div align="center">
+
+# Measuring Shortcut Contamination in Phishing Corpora: The Shortcut Index
+
+A screening score that shows how much of a phishing dataset can be solved by simple shortcuts
+
+<img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"> <img alt="Colab" src="https://img.shields.io/badge/Google_Colab-F9AB00?style=flat-square&logo=googlecolab&logoColor=white"> <img alt="ICCIT" src="https://img.shields.io/badge/ICCIT-2026-1B2A49?style=flat-square"> <img alt="License: MIT" src="https://img.shields.io/badge/License-MIT-2EA44F?style=flat-square">
+
+</div>
 
 Code and results for the paper
 
 > Md. Mahabubur Rahaman Siam, Soumik Das Dipon, and Sayma Rahman Shanta.
-> **The Shortcut Index: Screening Phishing Corpora for Shortcut Contamination.**
+> **Measuring Shortcut Contamination in Phishing Corpora: The Shortcut Index.**
 > 2026 29th International Conference on Computer and Information Technology (ICCIT),
 > Cox's Bazar, Bangladesh, 18–20 December 2026. IEEE.
 >
@@ -90,3 +98,11 @@ See `CITATION.cff`. A DOI will be added after publication in IEEE Xplore.
 ## Licence
 
 Code: MIT (see `LICENSE`). Each dataset keeps its own licence.
+
+---
+
+<div align="center">
+
+<a href="https://github.com/siam1234-Brand">Md. Mahabubur Rahaman Siam</a> | <a href="https://www.linkedin.com/in/md-mahabubur-rahaman-siam-47a283380">LinkedIn</a>
+
+</div>
